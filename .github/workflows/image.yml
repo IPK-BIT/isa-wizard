@@ -35,7 +35,7 @@ jobs:
           platforms: linux/amd64
           build-args: VCS_REF=${{ github.sha }}
           tags: |
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
-            ghcr.io/${{ github.repository }}:latest
+            ghcr.io/ipk-bit/isa-wizard:${{ github.sha }}
+            ghcr.io/ipk-bit/isa-wizard:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
