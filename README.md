@@ -26,6 +26,17 @@ The widget is entirely config-driven: a `WizardConfig` JSON document (see [`publ
 
 A live demo is deployed via GitHub Pages on every push to `main` (see `.github/workflows/gh-pages.yml`).
 
+## Container image
+
+`Dockerfile` builds the same standalone site as the GitHub Pages demo and serves it with nginx
+as a non-root user (port 8080, `/healthz`, read-only root filesystem with a writable `/tmp`).
+`.github/workflows/image.yml` publishes it on every push to `main` as
+`ghcr.io/ipk-bit/isa-wizard:<commit sha>` (and `:latest`).
+
+```sh
+docker build -t isa-wizard . && docker run --rm -p 8080:8080 isa-wizard
+```
+
 ## Development
 
 Requires a sibling `../isa4js` checkout (linked via `pnpm-workspace.yaml`/`package.json`) unless you're happy relying on the published `isa4js` package from npm.
