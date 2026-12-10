@@ -13,7 +13,7 @@
 		},
 		"datahub": {
 			"url": "https://git.nfdi4plants.org",
-			"clientId": "ee972a8d5ebacf828a79f37ea25e0353330798da754049c5722ebb4f1dd237ce",
+			"clientId": "200490ccbc9bd9e9f65eb50dfc8aa68ca3ea2c6c5eee7f51874ea0f07d4b4ced",
 			"scope": "api"
 		}
 	},
